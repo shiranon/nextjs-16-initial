@@ -1,0 +1,15 @@
+# Lefthook configuration for Haiot monorepo
+# https://github.com/evilmartians/lefthook
+
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      glob: '*.{js,jsx,ts,tsx,mjs}'
+      run: bun lint
+    format:
+      glob: '*.{js,jsx,ts,tsx,mjs}'
+      run: bun format-check
+    typecheck:
+      glob: '*.{ts,tsx}'
+      run: bun typecheck
